@@ -5,9 +5,9 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/monitoring/health"
-	"github.com/vertikon/mcp-hulk/internal/monitoring/observability"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-live-stream-core/internal/monitoring/health"
+	"github.com/vertikon/mcp-live-stream-core/internal/monitoring/observability"
+	"github.com/vertikon/mcp-live-stream-core/pkg/logger"
 	"go.uber.org/zap"
 )
 

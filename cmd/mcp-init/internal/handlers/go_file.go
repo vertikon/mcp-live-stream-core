@@ -9,8 +9,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/vertikon/mcp-hulk/cmd/mcp-init/internal/config"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-live-stream-core/cmd/mcp-init/internal/config"
+	"github.com/vertikon/mcp-live-stream-core/pkg/logger"
 	"go.uber.org/zap"
 )
 
